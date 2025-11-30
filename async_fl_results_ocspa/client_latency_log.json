@@ -1,0 +1,281 @@
+[
+  {
+    "task_id": "7cc5e570-fffc-4990-8bf4-ee092aa5cca0",
+    "client_id": "14066820741346931887",
+    "round": 1,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "ab140386-b8ad-4bf7-83ec-9c6c4e885db2",
+    "client_id": "1513580507473465846",
+    "round": 1,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "c8fdf66e-8158-43aa-a85f-94399af56aed",
+    "client_id": "14790759469354022913",
+    "round": 1,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "f8cd121e-61a4-48a7-98dd-6f6bfc3d4e2c",
+    "client_id": "15641344126931828917",
+    "round": 1,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "4740a775-6f05-48ba-a954-862d245679b4",
+    "client_id": "1513580507473465846",
+    "round": 3,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "8dea9e09-39df-4435-8d9d-605c78ed300a",
+    "client_id": "5202950323092843822",
+    "round": 3,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "69f95e22-2043-40b8-ada3-47afeda5e017",
+    "client_id": "1322542816377906986",
+    "round": 3,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "87699702-0284-4ec9-8a3c-a656a71720cf",
+    "client_id": "6742491803125690927",
+    "round": 3,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "2c58b2c5-b3e1-46c0-81e7-c47e761c8608",
+    "client_id": "11080667427066514463",
+    "round": 5,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "da429bb8-6e1e-483d-9daf-94819305e6bb",
+    "client_id": "16068404476199097866",
+    "round": 5,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "eec0dda8-2677-466a-a8d3-731077b93daa",
+    "client_id": "7427999056175095313",
+    "round": 5,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "73cc47f1-f574-4767-a57d-72c31f0fea99",
+    "client_id": "15641344126931828917",
+    "round": 5,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "c3c47c62-7e32-43b3-801d-e2196e87e88e",
+    "client_id": "14790759469354022913",
+    "round": 5,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "b37ff314-48a7-466e-9c94-4e87afeaa386",
+    "client_id": "6742491803125690927",
+    "round": 6,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "3684eb32-1547-4c90-8374-114298937bbb",
+    "client_id": "14066820741346931887",
+    "round": 6,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "692930a8-ec0b-4026-9b85-46e008f73263",
+    "client_id": "5202950323092843822",
+    "round": 6,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "288f0ab9-283b-4583-a3d1-c8ec91ac79ff",
+    "client_id": "11080667427066514463",
+    "round": 12,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "8b7a07b8-71b4-4dc2-b830-0d09a5faddf9",
+    "client_id": "15641344126931828917",
+    "round": 13,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "d2618a1b-5e91-4a3b-add6-9630c0f49c71",
+    "client_id": "1513580507473465846",
+    "round": 14,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "f47a5dbf-348c-4cdf-a453-e62190af5530",
+    "client_id": "14790759469354022913",
+    "round": 15,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "d5df3e4f-d96a-41a7-93e2-8f59d10c0144",
+    "client_id": "16068404476199097866",
+    "round": 16,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "d00d5f1b-544e-4f91-9573-4392d4b046d1",
+    "client_id": "7427999056175095313",
+    "round": 17,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "a02e8cf2-bb93-4d1e-99d5-5579a58a96a0",
+    "client_id": "1322542816377906986",
+    "round": 18,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "53d95e4b-1854-4523-ad2a-4e33b873e42f",
+    "client_id": "5202950323092843822",
+    "round": 19,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "ec0f0202-df00-469e-a297-ff0828971bb9",
+    "client_id": "11080667427066514463",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "665447e1-6519-4179-883d-1c07da404afa",
+    "client_id": "15641344126931828917",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "f547d376-072e-4836-b181-c3e9917389bb",
+    "client_id": "6742491803125690927",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "1883d5d6-8200-4b81-8f46-c266d9fd7d36",
+    "client_id": "14066820741346931887",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "dd42f392-a9a3-4e56-a13c-388dcb229a8c",
+    "client_id": "1513580507473465846",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "91952311-cd9f-42e3-9c07-68fd27143a35",
+    "client_id": "14790759469354022913",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  },
+  {
+    "task_id": "d3e20838-0640-4124-b924-d540cea40810",
+    "client_id": "16068404476199097866",
+    "round": 20,
+    "comm_latency": 0.0,
+    "compute_latency": 0.0,
+    "total_latency": 0.0,
+    "client_flops": 0.0
+  }
+]

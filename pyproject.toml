@@ -1,0 +1,78 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pytorchexample"
+version = "1.0.0"
+description = "Federated Learning with PyTorch and Flower (支持Non-IID)"
+license = "Apache-2.0"
+dependencies = [
+    "flwr[simulation]>=1.22.0",
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.flwr.app]
+publisher = "flwrlabs"
+
+[tool.flwr.app.components]
+serverapp = "pytorchexample.server_app:app"
+clientapp = "pytorchexample.client_app:app"
+
+[tool.flwr.app.config]
+num-server-rounds = 20   # 联邦学习总轮数
+fraction-evaluate = 0.5   # 每轮参与评估的客户端比例
+local-epochs = 4          # 客户端本地训练轮次
+learning-rate = 0.05     # 学习率
+batch-size = 128           # 批大小
+alpha = 0.5               # Non-IID程度（0.1=高异质性，0.5=中，1.0=低）
+k = 4                     # 触发聚合的最小客户端更新数量
+num-supernodes = 10  # 客户端数量
+
+# 新增：虚拟队列约束阈值（公式18、20参数）
+eta_max = 3.0  # AOI_of_client最大允许值（公平性约束）
+tau_max = 3.0  # AOI_of_update最大允许值（陈旧性约束）
+
+# OCSPA算法核心参数
+lyapunov_V = 10.0               # Lyapunov优化参数V
+cost_weight_alpha = 0.1         # 成本权重α
+max_selected_K = 4              # 每轮最大选择客户端数K_max
+max_aggregate_M = 3             # 每轮最大聚合客户端数M_max
+cost_calibrate_xi = 1.0         # 成本校准系数ξ
+
+
+# 时延计算基础参数
+model_param_size = 248000   # 模型参数大小（字节）
+fpo_per_minibatch = 65000000  # 每batch浮点运算量（FLOPs）
+downlink_bandwidth = 4800000  # 下行带宽（Hz）
+downlink_snr = 10              # 下行信噪比（dB）
+compute_jitter_factor = 0.5     # 计算抖动因子
+
+# 上行异构参数
+uplink_bandwidth_min = 100000   # 最小上行带宽：100kHz
+uplink_bandwidth_max = 5000000  # 最大上行带宽：5MHz
+uplink_snr_min = 0              # 最小上行SNR：0dB
+uplink_snr_max = 20             # 最大上行SNR：20dB
+
+
+# 算力异构参数
+compute_lognorm_mean = 5.0    # 对数均值（e^7 ≈ 1100 GFLOPs）
+compute_lognorm_sigma = 0.8   # 对数标准差
+min_flops = 10               # 最小算力（GFLOPs）
+max_flops = 500              # 最大算力（GFLOPs）
+
+
+[tool.flwr.federations]
+default = "local-simulation"
+
+[tool.flwr.federations.local-simulation]    # 本地模拟联邦学习
+options.num-supernodes = 10  # 客户端数量
+
+[tool.flwr.federations.local-simulation-gpu]    # GPU加速配置
+options.num-supernodes = 10
+options.backend.client-resources.num-cpus = 2
+options.backend.client-resources.num-gpus = 0.2
